@@ -1,7 +1,7 @@
 {
   "activities": [
     {
-      "name": "Course plan & offering",
+      "name": "Proplan",
       "color": "#6366f1"
     },
     {
@@ -32,16 +32,16 @@
   ],
   "entries": [
     {
-      "activity": "Course plan & offering",
+      "activity": "Proplan",
       "start": "2025-S1",
       "end": "2025-S2",
-      "label": "Offer",
+      "label": "Offering",
       "sublabel": "",
       "comment": "https://proplan.lth.se/ - Course offering approved for programs, single/free courses & assignments. Course plan approved for single/free courses and new courses. Divisions approve, thereafter SR approves.",
       "row": 1
     },
     {
-      "activity": "Course plan & offering",
+      "activity": "Proplan",
       "start": "2026-J1",
       "end": "2026-J2",
       "label": "Plan",
@@ -53,7 +53,7 @@
       "activity": "EMU",
       "start": "2025-S1",
       "end": "2025-S2",
-      "label": "Subgoals",
+      "label": "Annual tasks",
       "sublabel": "",
       "comment": "New tasks assigned to course responsible, coordinated via SR",
       "row": 1
@@ -64,16 +64,16 @@
       "end": "2025-S2",
       "label": "Update proplan",
       "sublabel": "",
-      "comment": "https://proplan.lth.se/ - Course responsible, examiner, teachers etc. can be updated in proplan. If proplan is wrong for the current year, inform SR",
+      "comment": "https://proplan.lth.se/ - Course responsible, examiner, teachers etc. can be updated in proplan. If proplan is wrong for the current year, inform study director",
       "row": 1
     },
     {
       "activity": "Course contact",
       "start": "2025-S1",
       "end": "2025-S2",
-      "label": "Department lists.",
+      "label": "Department lists",
       "sublabel": "",
-      "comment": "Update department lists, including course responsible and examiner. Should match proplan. Coordinated by GU responsible, signed by head of department and archived by department admin. The list should be updated (and signed) if changes are made over the year.",
+      "comment": "Update department lists, including course responsible and examiner. Should primarily match REALITY, but ideally also match Proplan. Coordinated by GU responsible, signed by head of department and archived by department admin. The list should be updated (and signed) if changes are made over the year.",
       "row": 2
     },
     {
