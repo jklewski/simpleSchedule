@@ -109,7 +109,7 @@
     },
     {
       "activity": "V1",
-      "start": "2026-A2",
+      "start": "2026-G2",
       "end": "2026-O2",
       "label": "VMTA01",
       "sublabel": "Introduction to Professional Civil Engineering",
@@ -120,7 +120,7 @@
       "activity": "V5",
       "start": "2026-J2",
       "end": "2026-U2",
-      "label": "VMTA01",
+      "label": "VBKM01",
       "sublabel": "Degree project",
       "comment": "30 HP, can be held at any point",
       "row": 4
