@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Schedule</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Header with filters -->
+    <header class="header">
+      <h1 class="header-title">Simple Schedule</h1>
+      <div class="filters">
+        <!-- JSON File Switcher -->
+        <div class="json-switcher">
+          <select id="json-switcher" class="json-select">
+            <option value="schedule">Education</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <!-- Label Filter Dropdown -->
+        <div class="filter-dropdown">
+          <button class="filter-toggle" id="label-toggle">
+            <span>Label</span>
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor">
+              <path d="M6 8L2 4h8z"/>
+            </svg>
+          </button>
+          <div class="filter-menu" id="label-menu">
+            <div class="filter-menu-content" id="label-options">
+              <!-- Checkboxes will be inserted here -->
+            </div>
+          </div>
+        </div>
+        <!-- Sublabel Filter Dropdown -->
+        <div class="filter-dropdown">
+          <button class="filter-toggle" id="sublabel-toggle">
+            <span>Sublabel</span>
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor">
+              <path d="M6 8L2 4h8z"/>
+            </svg>
+          </button>
+          <div class="filter-menu" id="sublabel-menu">
+            <div class="filter-menu-content" id="sublabel-options">
+              <!-- Checkboxes will be inserted here -->
+            </div>
+          </div>
+        </div>
+        <button id="clear-filters" class="btn-clear">Reset All</button>
+      </div>
+    </header>
+
+    <!-- Main chart container -->
+    <div class="chart-container">
+      <!-- Fixed sidebar with activity names -->
+      <div class="sidebar">
+        <div class="sidebar-header">
+          <div class="sidebar-cell header-cell">Activity</div>
+        </div>
+        <div class="sidebar-body" id="activity-list">
+          <!-- Activity names will be inserted here -->
+        </div>
+      </div>
+
+      <!-- Scrollable timeline area -->
+      <div class="timeline-wrapper">
+        <div class="timeline" id="timeline">
+          <!-- Timeline header rows -->
+          <div class="timeline-header" id="timeline-header">
+            <!-- Year row -->
+            <div class="header-row year-row" id="year-row"></div>
+            <!-- Month row -->
+            <div class="header-row month-row" id="month-row"></div>
+          </div>
+          <!-- Chart rows -->
+          <div class="chart-body" id="chart-body">
+            <!-- Activity rows with bars will be inserted here -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tooltip -->
+    <div class="tooltip" id="tooltip">
+      <div class="tooltip-label" id="tooltip-label"></div>
+      <div class="tooltip-sublabel" id="tooltip-sublabel"></div>
+      <div class="tooltip-comment" id="tooltip-comment"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

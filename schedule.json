@@ -1,0 +1,129 @@
+{
+  "activities": [
+    {
+      "name": "V1",
+      "color": "#6366f1"
+    },
+    {
+      "name": "V2",
+      "color": "#ec4899"
+    },
+    {
+      "name": "V3",
+      "color": "#10b981"
+    },
+    {
+      "name": "V4",
+      "color": "#F59E0B"
+    },
+    {
+      "name": "V5",
+      "color": "#0EA5E9"
+    },
+     {
+      "name": "Other",
+      "color": "#64748B"
+    }
+  ],
+  "entries": [
+    {
+      "activity": "Other",
+      "start": "2025-O2",
+      "end": "2025-N1",
+      "label": "VBKA05",
+      "sublabel": "Architectural Design",
+      "comment": "3 HP",
+      "row": 1
+    },
+    {
+      "activity": "V3",
+      "start": "2025-J2",
+      "end": "2025-M2",
+      "label": "VBKF01",
+      "sublabel": "Structural Engineering - Building Systems",
+      "comment": "7.5 HP",
+      "row": 1
+    },
+    {
+      "activity": "Other",
+      "start": "2025-J2",
+      "end": "2025-M2",
+      "label": "VBKF11",
+      "sublabel": "Structural Engineering (Fire)",
+      "comment": "7.5 HP",
+      "row": 1
+    },
+    {
+      "activity": "V2",
+      "start": "2026-J2",
+      "end": "2026-U1",
+      "label": "VBKF15",
+      "sublabel": "Structural Engineering",
+      "comment": "7.5 HP",
+      "row": 1
+    },
+    {
+      "activity": "V4",
+      "start": "2025-N1",
+      "end": "2025-J1",
+      "label": "VBKN06",
+      "sublabel": "Advanced Concrete Structures",
+      "comment": "7.5 HP",
+      "row": 1
+    },
+    {
+      "activity": "V5",
+      "start": "2026-S1",
+      "end": "2026-J1",
+      "label": "VBKN15",
+      "sublabel": "Design of Bridges and Advanced Structures",
+      "comment": "7.5 HP",
+      "row": 1
+    },
+    {
+      "activity": "V4",
+      "start": "2025-J2",
+      "end": "2025-M2",
+      "label": "VBKN26",
+      "sublabel": "Advanced Steel Structures",
+      "comment": "7.5 HP",
+      "row": 2
+    },
+    {
+      "activity": "V5",
+      "start": "2025-S1",
+      "end": "2025-O2",
+      "label": "VBKN31",
+      "sublabel": "Advanced Timber Structures",
+      "comment": "7.5 HP, also scheduled in V4",
+      "row": 2
+    },
+    {
+      "activity": "V5",
+      "start": "2026-N1",
+      "end": "2026-J1",
+      "label": "VBKN35",
+      "sublabel": "Risk and Information Management in the Built Environment",
+      "comment": "7.5 HP",
+      "row": 3
+    },
+    {
+      "activity": "V1",
+      "start": "2026-A2",
+      "end": "2026-O2",
+      "label": "VMTA01",
+      "sublabel": "Introduction to Professional Civil Engineering",
+      "comment": "4 HP, held on departmen tlevel",
+      "row": 1
+    },
+        {
+      "activity": "V5",
+      "start": "2026-J2",
+      "end": "2026-U2",
+      "label": "VMTA01",
+      "sublabel": "Degree project",
+      "comment": "30 HP, can be held at any point",
+      "row": 4
+    }
+  ]
+}

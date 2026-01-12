@@ -1,0 +1,224 @@
+{
+  "activities": [
+    {
+      "name": "Course plan & offering",
+      "color": "#6366f1"
+    },
+    {
+      "name": "Course contact",
+      "color": "#ec4899"
+    },
+    {
+      "name": "Schedule",
+      "color": "#10b981"
+    },
+    {
+      "name": "Economy",
+      "color": "#f59e0b"
+    },
+        {
+      "name": "EMU",
+      "color": "#8b5cf6"
+    },
+    {
+      "name": "CEQ",
+      "color": "#ef4444"
+    },
+    {
+      "name": "Incoming students",
+      "color": "#131234"
+    }
+
+  ],
+  "entries": [
+    {
+      "activity": "Course plan & offering",
+      "start": "2025-S1",
+      "end": "2025-S2",
+      "label": "Offer",
+      "sublabel": "",
+      "comment": "https://proplan.lth.se/ - Course offering approved for programs, single/free courses & assignments. Course plan approved for single/free courses and new courses. Divisions approve, thereafter SR approves.",
+      "row": 1
+    },
+    {
+      "activity": "Course plan & offering",
+      "start": "2026-J1",
+      "end": "2026-J2",
+      "label": "Plan",
+      "sublabel": "",
+      "comment": "https://proplan.lth.se/ - Course plan approved for programs and assignments. Divisions approve, thereafter SR approves.",
+      "row": 2
+    },
+    {
+      "activity": "EMU",
+      "start": "2025-S1",
+      "end": "2025-S2",
+      "label": "Subgoals",
+      "sublabel": "",
+      "comment": "New tasks assigned to course responsible, coordinated via SR",
+      "row": 1
+    },
+    {
+      "activity": "Course contact",
+      "start": "2025-S1",
+      "end": "2025-S2",
+      "label": "Update proplan",
+      "sublabel": "",
+      "comment": "https://proplan.lth.se/ - Course responsible, examiner, teachers etc. can be updated in proplan. If proplan is wrong for the current year, inform SR",
+      "row": 1
+    },
+    {
+      "activity": "Course contact",
+      "start": "2025-S1",
+      "end": "2025-S2",
+      "label": "Department lists.",
+      "sublabel": "",
+      "comment": "Update department lists, including course responsible and examiner. Should match proplan. Coordinated by GU responsible, signed by head of department and archived by department admin. The list should be updated (and signed) if changes are made over the year.",
+      "row": 2
+    },
+    {
+      "activity": "Schedule",
+      "start": "2025-S1",
+      "end": "2025-S2",
+      "label": "Teaching",
+      "sublabel": "",
+      "comment": "Individual teachers may sent a suggested schedule to LTH (schema@lth.lu.se). It is returned for review shortly after. Task by individual teachers.",
+      "row": 1
+    },
+    {
+      "activity": "Schedule",
+      "start": "2026-F1",
+      "end": "2026-F2",
+      "label": "Exams",
+      "sublabel": "",
+      "comment": "Exam schedule is sent to LTH (via joint excel sheet). Usually coordinated by GU responsible.",
+      "row": 1
+    },
+    {
+      "activity": "Economy",
+      "start": "2025-G1",
+      "end": "2025-G2",
+      "label": "Budget review",
+      "sublabel": "",
+      "comment": "Basis for next year's budget (# students, etc) is reviewed. Organized by department economy admin.",
+      "row": 1
+    },
+    {
+      "activity": "CEQ",
+      "start": "2025-S1",
+      "end": "2025-S2",
+      "label": "Verifying course responsible LP1",
+      "sublabel": "LP1",
+      "comment": "SR organize via GU responsible",
+      "row": 1
+    },
+    {
+      "activity": "CEQ",
+      "start": "2025-N1",
+      "end": "2025-N2",
+      "label": "Verifying course responsible LP2",
+      "sublabel": "LP2",
+      "comment": "SR organize via GU responsible",
+      "row": 1
+    },
+    {
+      "activity": "CEQ",
+      "start": "2025-N2",
+      "end": "2025-D1",
+      "label": "Follow-up LP1",
+      "sublabel": "LP1",
+      "comment": "PLED organize for years 1-3, otherwise course responsible.",
+      "row": 2
+    },
+    {
+      "activity": "CEQ",
+      "start": "2026-J1",
+      "end": "2026-J2",
+      "label": "Verifying course responsible LP3",
+      "sublabel": "LP3",
+      "comment": "SR organize via GU responsible",
+      "row": 1
+    },
+    {
+      "activity": "CEQ",
+      "start": "2026-J1",
+      "end": "2026-J2",
+      "label": "Follow-up LP2",
+      "sublabel": "LP2",
+      "comment": "PLED organize for years 1-3, otherwise course responsible.",
+      "row": 2
+    },
+    {
+      "activity": "CEQ",
+      "start": "2026-A1",
+      "end": "2026-A2",
+      "label": "Verifying course responsible LP4",
+      "sublabel": "LP4",
+      "comment": "SR organize via GU responsible",
+      "row": 1
+    },
+    {
+      "activity": "CEQ",
+      "start": "2026-A1",
+      "end": "2026-A2",
+      "label": "Follow-up LP3",
+      "sublabel": "LP3",
+      "comment": "PLED organize for years 1-3, otherwise course responsible.",
+      "row": 2
+    },
+    {
+      "activity": "CEQ",
+      "start": "2025-O1",
+      "end": "2025-O2",
+      "label": "Follow-up LP4",
+      "sublabel": "LP4",
+      "comment": "PLED organize for years 1-3, otherwise course responsible.",
+      "row": 2
+    },
+    {
+      "activity": "CEQ",
+      "start": "2025-S1",
+      "end": "2025-S2",
+      "label": "Comments CEQ-system LP3",
+      "sublabel": "LP3",
+      "comment": "https://www.ceq.lth.se/ceq/ - Course responsible submits comments to the CEQ system.",
+      "row": 3
+    },
+    {
+      "activity": "CEQ",
+      "start": "2025-N1",
+      "end": "2025-N2",
+      "label": "Comments CEQ-system LP4",
+      "sublabel": "LP4",
+      "comment": "https://www.ceq.lth.se/ceq/ - Course responsible submits comments to the CEQ system.",
+      "row": 3
+    },
+    {
+      "activity": "CEQ",
+      "start": "2026-F1",
+      "end": "2026-F2",
+      "label": "Comments CEQ-system LP1",
+      "sublabel": "LP1",
+      "comment": "https://www.ceq.lth.se/ceq/ - Course responsible submits comments to the CEQ system.",
+      "row": 3
+    },
+    {
+      "activity": "CEQ",
+      "start": "2026-Y1",
+      "end": "2026-Y2",
+      "label": "Comments CEQ-system LP2",
+      "sublabel": "LP2",
+      "comment": "https://www.ceq.lth.se/ceq/ - Course responsible submits comments to the CEQ system.",
+      "row": 3
+    },
+    {
+      "activity": "Incoming students",
+      "start": "2026-J1",
+      "end": "2026-J2",
+      "label": "Solomove",
+      "sublabel": "",
+      "comment": "www.solemove.lu.se. - Course responsible reviews student requirements if any.",
+      "row": 1
+    }
+  ]
+}
